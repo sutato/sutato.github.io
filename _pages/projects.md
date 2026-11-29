@@ -12,8 +12,8 @@ nav_order: 3
 <h2 class="proj-section">Funded research programs</h2>
 
 <article class="program">
-  <a class="program-figure" href="https://doi.org/10.1016/j.actamat.2026.122949" target="_blank" rel="noopener">
-    <img src="{{ '/assets/img/publication_preview/acta2026.png' | relative_url }}" alt="Grain selection in laser powder bed fusion predicted by phase-field simulation (Acta Materialia 2026)" loading="lazy">
+  <a class="program-figure" href="https://www.darpa.mil/research/programs/structures-uniquely-resolved-guarantee-endurance" target="_blank" rel="noopener">
+    <img src="{{ '/assets/img/projects/darpa-surge-prime.png' | relative_url }}" alt="DARPA SURGE project overview: real-time monitoring, microstructure twin, and microstructure-based life prediction with experimental validation" loading="lazy">
   </a>
   <div class="program-body">
     <div class="program-head">
@@ -36,14 +36,14 @@ nav_order: 3
       <dd>Texas A&amp;M University, Auburn University, University of California San Diego, and AlphaSTAR</dd>
     </dl>
     <div class="proj-links">
-      <a class="proj-btn proj-btn-primary" href="https://www.darpa.mil/research/programs/structures-uniquely-resolved-guarantee-endurance" target="_blank" rel="noopener"
-        >Program homepage ↗</a
+      <a class="proj-btn" href="https://www.darpa.mil/research/programs/structures-uniquely-resolved-guarantee-endurance" target="_blank" rel="noopener"
+        >Program homepage</a
       >
       <a class="proj-btn" href="https://news.engin.umich.edu/2025/04/remote-repairs-discovering-the-longevity-of-3d-printed-metal-parts/" target="_blank" rel="noopener"
-        >Project news ↗</a
+        >Project news</a
       >
-      <a class="proj-btn" href="https://doi.org/10.1016/j.actamat.2026.122949" target="_blank" rel="noopener">Paper: Acta Mater. 2026 ↗</a>
-      <a class="proj-btn" href="{{ '/projects/2_project/' | relative_url }}">Project details →</a>
+      <a class="proj-btn" href="https://doi.org/10.1016/j.actamat.2026.122949" target="_blank" rel="noopener">Paper: Acta Mater. 2026</a>
+      <a class="proj-btn" href="{{ '/projects/2_project/' | relative_url }}">Project details</a>
     </div>
   </div>
 </article>
@@ -81,17 +81,17 @@ nav_order: 3
       <dd>General Motors Technical Center and Pacific Northwest National Laboratory</dd>
     </dl>
     <div class="proj-links">
-      <a class="proj-btn proj-btn-primary" href="https://hpc4energyinnovation.llnl.gov/" target="_blank" rel="noopener">Program homepage ↗</a>
+      <a class="proj-btn" href="https://hpc4energyinnovation.llnl.gov/" target="_blank" rel="noopener">Program homepage</a>
       <a
         class="proj-btn"
         href="https://hpc4energyinnovation.llnl.gov/sites/hpc4energyinnovation/files/2026-03/Cai_GM_HPC4EI_Workshop_FEB2026.pdf"
         target="_blank"
         rel="noopener"
-        >Project overview (PDF) ↗</a
+        >Project overview (PDF)</a
       >
-      <a class="proj-btn" href="https://doi.org/10.1016/j.jmatprotec.2023.118154" target="_blank" rel="noopener">Paper: J. Mater. Process. Technol. 2023 ↗</a>
-      <a class="proj-btn" href="{{ '/projects/5_project/' | relative_url }}">Details: CGMD →</a>
-      <a class="proj-btn" href="{{ '/projects/1_project/' | relative_url }}">Details: multiscale drying →</a>
+      <a class="proj-btn" href="https://doi.org/10.1016/j.jmatprotec.2023.118154" target="_blank" rel="noopener">Paper: J. Mater. Process. Technol. 2023</a>
+      <a class="proj-btn" href="{{ '/projects/5_project/' | relative_url }}">Details: CGMD</a>
+      <a class="proj-btn" href="{{ '/projects/1_project/' | relative_url }}">Details: multiscale drying</a>
     </div>
   </div>
 </article>
@@ -114,9 +114,9 @@ nav_order: 3
         <span class="method-tag">Multiphysics</span><span class="method-tag">Electrochemistry</span><span class="method-tag">COMSOL</span>
       </div>
       <div class="proj-links">
-        <a class="proj-btn" href="https://doi.org/10.1126/sciadv.adr4292" target="_blank" rel="noopener">Sci. Adv. 2025 ↗</a>
-        <a class="proj-btn" href="https://doi.org/10.1002/aenm.202405026" target="_blank" rel="noopener">Adv. Energy Mater. 2025 ↗</a>
-        <a class="proj-btn" href="{{ '/projects/3_project/' | relative_url }}">Details →</a>
+        <a class="proj-btn" href="https://doi.org/10.1126/sciadv.adr4292" target="_blank" rel="noopener">Sci. Adv. 2025</a>
+        <a class="proj-btn" href="https://doi.org/10.1002/aenm.202405026" target="_blank" rel="noopener">Adv. Energy Mater. 2025</a>
+        <a class="proj-btn" href="{{ '/projects/3_project/' | relative_url }}">Details</a>
       </div>
     </div>
   </article>
@@ -133,8 +133,8 @@ nav_order: 3
         <span class="method-tag">Crystal plasticity</span><span class="method-tag">Phase-field</span><span class="method-tag">Fortran + MATLAB</span>
       </div>
       <div class="proj-links">
-        <a class="proj-btn" href="{{ '/presentations/' | relative_url }}">TMS 2025 talk →</a>
-        <a class="proj-btn" href="{{ '/projects/4_project/' | relative_url }}">Details →</a>
+        <a class="proj-btn" href="{{ '/presentations/' | relative_url }}">TMS 2025 talk</a>
+        <a class="proj-btn" href="{{ '/projects/4_project/' | relative_url }}">Details</a>
       </div>
     </div>
   </article>
@@ -151,8 +151,8 @@ nav_order: 3
         <span class="method-tag">CFD–DEM</span><span class="method-tag">Heat source modeling</span><span class="method-tag">Phase-field</span>
       </div>
       <div class="proj-links">
-        <a class="proj-btn" href="https://doi.org/10.1016/j.ijmecsci.2021.106740" target="_blank" rel="noopener">Int. J. Mech. Sci. 2021 ↗</a>
-        <a class="proj-btn" href="{{ '/projects/6_project/' | relative_url }}">Details →</a>
+        <a class="proj-btn" href="https://doi.org/10.1016/j.ijmecsci.2021.106740" target="_blank" rel="noopener">Int. J. Mech. Sci. 2021</a>
+        <a class="proj-btn" href="{{ '/projects/6_project/' | relative_url }}">Details</a>
       </div>
     </div>
   </article>
@@ -175,7 +175,7 @@ nav_order: 3
   /* Funded programs: figure on the left, facts on the right. */
   .program {
     display: grid;
-    grid-template-columns: 260px 1fr;
+    grid-template-columns: 280px 1fr;
     gap: 1.5rem;
     padding: 1.25rem;
     margin-bottom: 1.25rem;
@@ -196,7 +196,6 @@ nav_order: 3
   }
   .program-figure {
     align-self: start;
-    aspect-ratio: 1 / 1;
     padding: 0.5rem;
   }
   .program-figure img,
@@ -282,22 +281,15 @@ nav_order: 3
   .proj-links {
     display: flex;
     flex-wrap: wrap;
-    gap: 0.4rem;
+    gap: 0.25rem 1.1rem;
   }
   .proj-btn {
-    font-size: 0.8rem;
-    line-height: 1.4;
-    padding: 0.2rem 0.7rem;
-    border: 1px solid var(--global-theme-color);
-    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
     color: var(--global-theme-color);
-    white-space: nowrap;
   }
-  .proj-btn:hover,
-  .proj-btn-primary {
-    background: var(--global-theme-color);
-    color: #fff !important;
-    text-decoration: none;
+  .proj-btn:hover {
+    text-decoration: underline;
   }
 
   /* Other projects: image cards. */
@@ -388,9 +380,10 @@ nav_order: 3
       padding: 1rem;
     }
     .program-figure {
-      aspect-ratio: 4 / 3;
-      max-height: 260px;
       width: 100%;
+    }
+    .program-figure img {
+      max-height: 380px;
     }
   }
   @media (max-width: 575.98px) {
@@ -403,9 +396,6 @@ nav_order: 3
     }
     .program-facts dd {
       margin-bottom: 0.55rem;
-    }
-    .proj-btn {
-      white-space: normal;
     }
   }
 </style>
