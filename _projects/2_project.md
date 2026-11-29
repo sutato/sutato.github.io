@@ -14,4 +14,4 @@ The framework couples CALPHAD thermodynamics, columnar-to-equiaxed transition cr
 
 **Methods:** Fortran, MATLAB, Python, CALPHAD, phase-field modeling, Gaussian processes, uncertainty quantification.
 
-**Program context:** DARPA SURGE collaboration with Texas A&M University and AlphaSTAR.
+**Program context:** DARPA SURGE collaboration with Texas A&M University, Auburn University, University of California San Diego, and AlphaSTAR.
