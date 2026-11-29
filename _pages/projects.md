@@ -49,8 +49,8 @@ nav_order: 3
 </article>
 
 <article class="program">
-  <a class="program-figure" href="https://doi.org/10.1016/j.jmatprotec.2023.118154" target="_blank" rel="noopener">
-    <img src="{{ '/assets/img/publication_preview/jmpt2023.png' | relative_url }}" alt="Coarse-grained molecular dynamics of cathode electrode drying and debonding (J. Mater. Process. Technol. 2023)" loading="lazy">
+  <a class="program-figure" href="https://hpc4energyinnovation.llnl.gov/" target="_blank" rel="noopener">
+    <img src="{{ '/assets/img/projects/doe-hpc4ei-drying.png' | relative_url }}" alt="Electrode drying process and the three-step computational framework: CGMD mixing and solvent loss, multiphysics binder migration, and CGMD bonding" loading="lazy">
   </a>
   <div class="program-body">
     <div class="program-head">
