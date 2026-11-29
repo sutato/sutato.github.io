@@ -12,7 +12,7 @@ nav_order: 3
 <h2 class="proj-section">Funded research programs</h2>
 
 <article class="program">
-  <a class="program-figure" href="https://www.darpa.mil/research/programs/structures-uniquely-resolved-guarantee-endurance" target="_blank" rel="noopener">
+  <a class="program-figure" href="https://sites.google.com/umich.edu/surge/home" target="_blank" rel="noopener">
     <img src="{{ '/assets/img/projects/darpa-surge-prime.png' | relative_url }}" alt="DARPA SURGE project overview: real-time monitoring, microstructure twin, and microstructure-based life prediction with experimental validation" loading="lazy">
   </a>
   <div class="program-body">
@@ -36,7 +36,7 @@ nav_order: 3
       <dd>Texas A&amp;M University, Auburn University, University of California San Diego, and AlphaSTAR</dd>
     </dl>
     <div class="proj-links">
-      <a class="proj-btn" href="https://www.darpa.mil/research/programs/structures-uniquely-resolved-guarantee-endurance" target="_blank" rel="noopener"
+      <a class="proj-btn" href="https://sites.google.com/umich.edu/surge/home" target="_blank" rel="noopener"
         >Program homepage</a
       >
       <a class="proj-btn" href="https://news.engin.umich.edu/2025/04/remote-repairs-discovering-the-longevity-of-3d-printed-metal-parts/" target="_blank" rel="noopener"
