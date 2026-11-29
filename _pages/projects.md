@@ -11,10 +11,10 @@ horizontal: true
 
 Projects are grouped by application area. The tags on each project show the computational methods behind it; the same multiscale, multiphysics, and physics-informed AI capabilities run across both areas.
 
+<div class="projects">
 <a id="funded-research-programs" href=".#funded-research-programs">
   <h2 class="category">funded research programs</h2>
 </a>
-
 <div class="programs">
   <article class="program">
     <header class="program-head">
@@ -70,6 +70,7 @@ Projects are grouped by application area. The tags on each project show the comp
       <a class="program-link" href="{{ '/projects/1_project/' | relative_url }}">Related project: Multiscale Battery Electrode Drying →</a>
     </div>
   </article>
+</div>
 </div>
 
 <style>
