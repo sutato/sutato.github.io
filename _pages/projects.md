@@ -96,7 +96,7 @@ nav_order: 3
   </div>
 </article>
 
-<h2 class="proj-section">Independent &amp; collaborative projects</h2>
+<h2 class="proj-section">Other research projects</h2>
 
 <div class="proj-grid">
   <article class="proj-card">
