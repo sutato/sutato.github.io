@@ -2,19 +2,13 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Research projects in battery manufacturing and metal additive manufacturing, tagged by the computational methods they use.
+description: Funded research programs and computational modeling projects in battery manufacturing and metal additive manufacturing.
 nav: true
 nav_order: 3
-display_categories: [battery manufacturing, metal additive manufacturing]
-horizontal: true
 ---
 
-Projects are grouped by application area. The tags on each project show the computational methods behind it; the same multiscale, multiphysics, and physics-informed AI capabilities run across both areas.
+<h2 class="proj-section">Funded research programs</h2>
 
-<div class="projects">
-<a id="funded-research-programs" href=".#funded-research-programs">
-  <h2 class="category">funded research programs</h2>
-</a>
 <div class="programs">
   <article class="program">
     <header class="program-head">
@@ -35,7 +29,6 @@ Projects are grouped by application area. The tags on each project show the comp
       <dt>Collaborators</dt>
       <dd>Texas A&amp;M University, Auburn University, University of California San Diego, and AlphaSTAR</dd>
     </dl>
-    <a class="program-link" href="{{ '/projects/2_project/' | relative_url }}">Related project: Physics-Informed AI for LPBF Grain Prediction →</a>
   </article>
 
   <article class="program">
@@ -65,19 +58,45 @@ Projects are grouped by application area. The tags on each project show the comp
       <dt>Collaborators</dt>
       <dd>General Motors Technical Center and Pacific Northwest National Laboratory</dd>
     </dl>
-    <div class="program-links">
-      <a class="program-link" href="{{ '/projects/5_project/' | relative_url }}">Related project: Coarse-Grained Molecular Dynamics for Electrode Manufacturing →</a>
-      <a class="program-link" href="{{ '/projects/1_project/' | relative_url }}">Related project: Multiscale Battery Electrode Drying →</a>
-    </div>
   </article>
 </div>
-</div>
+
+<h2 class="proj-section">Research projects</h2>
+
+{% assign sorted_projects = site.projects | sort: "importance" %}
+
+<ul class="proj-list">
+  {% for project in sorted_projects %}
+    <li class="proj-item">
+      <a class="proj-title" href="{{ project.url | relative_url }}">{{ project.title }}</a>
+      <p class="proj-desc">{{ project.description }}</p>
+      {% if project.methods %}
+        <div class="method-tags">
+          {% for method in project.methods %}
+            <span class="method-tag">{{ method }}</span>
+          {% endfor %}
+        </div>
+      {% endif %}
+    </li>
+  {% endfor %}
+</ul>
 
 <style>
+  .proj-section {
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 0 0 1rem;
+    padding-bottom: 0.4rem;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  .programs + .proj-section {
+    margin-top: 2.5rem;
+  }
+
+  /* Funded programs */
   .programs {
     display: grid;
     gap: 1rem;
-    margin-bottom: 2rem;
   }
   .program {
     padding: 1rem 1.25rem;
@@ -108,14 +127,14 @@ Projects are grouped by application area. The tags on each project show the comp
     color: var(--global-text-color);
   }
   .program .program-title {
-    font-size: 1.15rem;
+    font-size: 1.1rem;
     margin: 0 0 0.75rem;
   }
   .program-facts {
     display: grid;
     grid-template-columns: 8.5rem 1fr;
     gap: 0.5rem 1rem;
-    margin: 0 0 0.75rem;
+    margin: 0;
   }
   .program-facts dt {
     font-weight: 600;
@@ -143,14 +162,46 @@ Projects are grouped by application area. The tags on each project show the comp
     color: var(--global-text-color-light);
     white-space: nowrap;
   }
-  .program-links {
+
+  /* Research projects: one plain list */
+  .proj-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+  .proj-item {
+    padding: 0.9rem 0;
+    border-bottom: 1px solid var(--global-divider-color);
+  }
+  .proj-item:first-child {
+    padding-top: 0;
+  }
+  .proj-item:last-child {
+    border-bottom: 0;
+  }
+  .proj-title {
+    font-size: 1.05rem;
+    font-weight: 600;
+  }
+  .proj-desc {
+    margin: 0.25rem 0 0;
+  }
+  .method-tags {
     display: flex;
-    flex-direction: column;
-    gap: 0.25rem;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+    margin-top: 0.5rem;
   }
-  .program-link {
-    font-size: 0.9rem;
+  .method-tag {
+    font-size: 0.75rem;
+    line-height: 1.4;
+    padding: 0.1rem 0.5rem;
+    border: 1px solid var(--global-theme-color);
+    border-radius: 999px;
+    color: var(--global-theme-color);
+    white-space: nowrap;
   }
+
   @media (max-width: 575.98px) {
     .program {
       padding: 0.9rem 1rem;
@@ -164,54 +215,3 @@ Projects are grouped by application area. The tags on each project show the comp
     }
   }
 </style>
-
-<style>
-  .projects .method-tags {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.35rem;
-    margin-top: 0.5rem;
-  }
-  .projects .method-tag {
-    font-size: 0.75rem;
-    line-height: 1.4;
-    padding: 0.1rem 0.5rem;
-    border: 1px solid var(--global-theme-color);
-    border-radius: 999px;
-    color: var(--global-theme-color);
-    white-space: nowrap;
-  }
-</style>
-
-<div class="projects">
-{% for category in page.display_categories %}
-  {% assign categorized_projects = site.projects | where: "category", category %}
-  {% assign sorted_projects = categorized_projects | sort: "importance" %}
-  <a id="{{ category | slugify }}" href=".#{{ category | slugify }}">
-    <h2 class="category">{{ category }}</h2>
-  </a>
-  <div class="container">
-    <div class="row row-cols-1 row-cols-md-2">
-    {% for project in sorted_projects %}
-      <div class="col mb-4">
-        <a href="{{ project.url | relative_url }}">
-          <div class="card h-100 hoverable">
-            <div class="card-body">
-              <h3 class="card-title">{{ project.title }}</h3>
-              <p class="card-text">{{ project.description }}</p>
-              {% if project.methods %}
-                <div class="method-tags">
-                  {% for method in project.methods %}
-                    <span class="method-tag">{{ method }}</span>
-                  {% endfor %}
-                </div>
-              {% endif %}
-            </div>
-          </div>
-        </a>
-      </div>
-    {% endfor %}
-    </div>
-  </div>
-{% endfor %}
-</div>
