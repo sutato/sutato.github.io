@@ -80,19 +80,6 @@ nav_order: 3
       <dt>Collaborators</dt>
       <dd>General Motors Technical Center and Pacific Northwest National Laboratory</dd>
     </dl>
-    <div class="proj-links">
-      <a class="proj-btn" href="https://hpc4energyinnovation.llnl.gov/" target="_blank" rel="noopener">Program homepage</a>
-      <a
-        class="proj-btn"
-        href="https://hpc4energyinnovation.llnl.gov/sites/hpc4energyinnovation/files/2026-03/Cai_GM_HPC4EI_Workshop_FEB2026.pdf"
-        target="_blank"
-        rel="noopener"
-        >Project overview (PDF)</a
-      >
-      <a class="proj-btn" href="https://doi.org/10.1016/j.jmatprotec.2023.118154" target="_blank" rel="noopener">Paper: J. Mater. Process. Technol. 2023</a>
-      <a class="proj-btn" href="{{ '/projects/5_project/' | relative_url }}">Details: CGMD</a>
-      <a class="proj-btn" href="{{ '/projects/1_project/' | relative_url }}">Details: multiscale drying</a>
-    </div>
   </div>
 </article>
 
@@ -249,6 +236,9 @@ nav_order: 3
     gap: 0.45rem 1rem;
     margin: 0 0 0.9rem;
     font-size: 0.95rem;
+  }
+  .program-facts:last-child {
+    margin-bottom: 0;
   }
   .program-facts dt {
     font-weight: 600;
