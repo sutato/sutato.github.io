@@ -23,11 +23,13 @@ latest_posts:
   limit: 3
 ---
 
-I am an Assistant Research Scientist in the Department of Mechanical Engineering at the University of Michigan. My research focuses on developing physics-based and AI-accelerated computational frameworks to understand and optimize advanced manufacturing processes, with an emphasis on battery electrode manufacturing and metal additive manufacturing.
+I am an Assistant Research Scientist in the Department of Mechanical Engineering at the University of Michigan, working with Prof. Lei Chen. I received my Ph.D. in Engineering Mechanics from Dalian University of Technology in 2023.
 
-My work integrates multiscale modeling, multiphysics simulations, and machine learning to establish quantitative relationships between manufacturing processes, microstructure evolution, and material performance. I have developed computational approaches spanning particle-scale interactions, continuum transport, solidification and grain evolution, and data-driven surrogate modeling.
+My research focuses on **physics-based and AI-accelerated multiscale modeling** to establish predictive **process–microstructure–performance relationships** in advanced manufacturing. By generating high-fidelity, physics-informed simulation data, my work aims to support the development of reliable AI models for predictive and intelligent manufacturing, with two primary research areas:
 
-Through collaborations with academic institutions, national laboratories, and industry partners, I aim to translate computational advances into practical solutions for manufacturing process design and optimization.
+- **Additive Manufacturing:** Multiscale modeling of directed energy deposition (DED) and laser powder bed fusion (LPBF), spanning particle-scale heat and mass transfer, solidification and microstructure evolution, and material performance prediction.
+
+- **Battery Manufacturing:** Physics-based modeling of conventional wet electrode manufacturing, including particle mixing and electrode drying, as well as dry electrode manufacturing, with an emphasis on PTFE fibrillation, particle–fibril interactions, and microstructure formation.
 
 ### Research highlights
 
