@@ -6,7 +6,7 @@ subtitle: Assistant Research Scientist · Mechanical Engineering · University o
 
 profile:
   align: right
-  image: prof_pic.jpg
+  image: prof_pic_qianse.png
   image_circular: false
 
 selected_papers: true
