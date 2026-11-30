@@ -137,6 +137,6 @@
     { "name": "Basketball", "icon": "fa-solid fa-basketball", "keywords": ["Basketball"] },
     { "name": "Camping", "icon": "fa-solid fa-campground", "keywords": ["Camping"] },
     { "name": "Hiking", "icon": "fa-solid fa-person-hiking", "keywords": ["Hiking"] },
-    { "name": "Driving", "icon": "fa-solid fa-car", "keywords": ["Driving"] }
+    { "name": "Snowboarding", "icon": "fa-solid fa-person-snowboarding", "keywords": ["Snowboarding"] }
   ]
 }
