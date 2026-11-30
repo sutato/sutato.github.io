@@ -2,7 +2,6 @@
 layout: page
 permalink: /presentations/
 title: presentations
-description: Selected conference presentations, invited talks, seminars, and research presentations by Xinxin Yao.
 nav: true
 nav_order: 4
 ---
