@@ -22,7 +22,7 @@ latest_posts:
   limit: 3
 ---
 
-I am an Assistant Research Scientist in the Department of Mechanical Engineering at the University of Michigan–Dearborn, working with Prof. Lei Chen. I received my Ph.D. in Engineering Mechanics from Dalian University of Technology in 2023.
+I am an Assistant Research Scientist in the Department of Mechanical Engineering at the University of Michigan–Dearborn, working with [Prof. Lei Chen](https://experts.umich.edu/6372-lei-chen/grants). I received my Ph.D. in Engineering Mechanics from Dalian University of Technology in 2023.
 
 My research focuses on **physics-based and AI-accelerated multiscale modeling** to establish predictive **process–microstructure–performance relationships** in advanced manufacturing. These computational frameworks also generate high-fidelity, physics-consistent data to support AI-driven prediction, process optimization, and intelligent manufacturing. My research spans two primary areas:
 
