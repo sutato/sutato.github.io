@@ -261,7 +261,7 @@ nav_order: 3
     .collab-grid {
       grid-template-columns: 1fr;
       max-width: 521px;
-      margin: 0 auto;
+      margin: 0 auto 1.75rem;
     }
   }
   @media (max-width: 767.98px) {
