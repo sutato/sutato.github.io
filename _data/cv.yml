@@ -1,19 +1,6 @@
 cv:
   name: Xinxin Yao
   label: Computational Scientist | Multiphysics Modeling | AI for Advanced Manufacturing
-  email: yaoxinx@umich.edu
-  phone: "+1 734-596-1600"
-  location: Ann Arbor, Michigan, USA
-  image: ""
-  summary: >-
-    Computational scientist and mechanical engineer developing physics-based and AI-accelerated models for battery manufacturing, additive manufacturing, and computational materials science. Experienced in multiscale simulation, scientific computing, high-performance computing, and process–structure–property modeling across academic and industrial R&D.
-
-  social_networks:
-    - network: LinkedIn
-      username: xinxin-yao
-    - network: GitHub
-      username: sutato
-
   sections:
     Education:
       - institution: Dalian University of Technology
