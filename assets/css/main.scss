@@ -119,3 +119,14 @@
   margin-right: 0.35rem;
   color: var(--global-theme-color);
 }
+
+// Category labels in the theme color, like the reference CV: interest names, skill group names, language names.
+.cv .interest-item,
+.cv .skill-item strong,
+.cv .language-item strong {
+  color: var(--global-theme-color);
+}
+
+.cv .skill-item i {
+  color: var(--global-theme-color);
+}
