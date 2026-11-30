@@ -53,9 +53,13 @@
 }
 
 @media (min-width: 768px) {
+  // The gem gives the content column `mt-2 mt-md-0`, but Tailwind's layered `.mt-2 { … !important }` wins on
+  // desktop too and cannot be overridden from unlayered CSS, so the title sits 8px low. Give the date column
+  // the same 0.5rem so badge and title start on the same line.
   .cv .list-group-item > .row > .col-md-2 {
     flex: 0 0 170px;
     max-width: 170px;
+    margin-top: 0.5rem;
   }
 
   .cv .list-group-item > .row > .col-md-10 {
@@ -89,4 +93,29 @@
   padding: 0 0.5em;
   line-height: 1;
   vertical-align: top;
+}
+
+// Interests: icon + name in two columns, like the reference CV. The gem renders "<strong>name:</strong> keywords";
+// each interest carries its name in `keywords`, so the bold "name:" label is hidden.
+.cv a#interests + .card .card-text {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1.5rem;
+}
+
+@media (max-width: 575.98px) {
+  .cv a#interests + .card .card-text {
+    grid-template-columns: 1fr;
+  }
+}
+
+.cv .interest-item strong {
+  display: none;
+}
+
+.cv .interest-item i {
+  width: 1.5em;
+  text-align: center;
+  margin-right: 0.35rem;
+  color: var(--global-theme-color);
 }
