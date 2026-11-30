@@ -15,3 +15,5 @@ Projects include modeling how conductive alignment enhances cathode utilization 
 **Methods:** COMSOL Multiphysics, electrochemical transport, electric-field modeling, mechanics, heat transfer.
 
 **Research goal:** connect processing conditions and mesoscale structure to electrochemical performance and reliability.
+
+**Program context:** DOE-funded project (2022–2025), _Coal-Derived Carbon Composites for Advanced Additive Manufacturing_, in collaboration with the University of Delaware.

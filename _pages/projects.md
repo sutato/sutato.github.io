@@ -50,6 +50,45 @@ nav_order: 3
 
 <article class="program">
   <div class="program-figure">
+    <img src="{{ '/assets/img/publication_preview/sciadv2025.png' | relative_url }}" alt="Conductive filler alignment in extrusion-printed solid-state battery cathode composites (Science Advances 2025)" loading="lazy">
+  </div>
+  <div class="program-body">
+    <div class="program-head">
+      <span class="program-agency">DOE Program</span>
+      <span class="program-funding">Funded $1.25M</span>
+      <span class="program-area">2022–2025</span>
+      <span class="program-area">Battery manufacturing</span>
+      <span class="program-area">Additive manufacturing</span>
+    </div>
+    <h3 class="program-title">Coal-Derived Carbon Composites for Advanced Additive Manufacturing</h3>
+    <dl class="program-facts">
+      <dt>Sponsor</dt>
+      <dd>U.S. Department of Energy (DOE)</dd>
+      <dt>Contribution</dt>
+      <dd>
+        Physics-based computational modeling of conductive filler alignment and microstructure–property relationships in extrusion-based additive manufacturing of
+        solid-state battery electrodes.
+      </dd>
+      <dt>Collaborators</dt>
+      <dd>University of Delaware</dd>
+    </dl>
+    <div class="proj-links">
+      <a
+        class="proj-btn"
+        href="https://www.energy.gov/hgeo/articles/funding-opportunity-announcement-2405-advanced-coal-waste-processing-production-coal"
+        target="_blank"
+        rel="noopener"
+        >Program homepage</a
+      >
+      <a class="proj-btn" href="https://cbe.udel.edu/news/2022/03/09/sustainably-sourcing-coal-waste/" target="_blank" rel="noopener">Project news</a>
+      <a class="proj-btn" href="https://doi.org/10.1126/sciadv.adr4292" target="_blank" rel="noopener">Paper: Sci. Adv. 2025</a>
+      <a class="proj-btn" href="{{ '/projects/3_project/' | relative_url }}">Project details</a>
+    </div>
+  </div>
+</article>
+
+<article class="program">
+  <div class="program-figure">
     <img src="{{ '/assets/img/projects/doe-hpc4ei-drying.png' | relative_url }}" alt="Electrode drying process and the three-step computational framework: CGMD mixing and solvent loss, multiphysics binder migration, and CGMD bonding" loading="lazy">
   </div>
   <div class="program-body">
@@ -86,28 +125,6 @@ nav_order: 3
 <h2 class="proj-section">Other research projects</h2>
 
 <div class="proj-grid">
-  <article class="proj-card">
-    <div class="proj-figure">
-      <img src="{{ '/assets/img/publication_preview/sciadv2025.png' | relative_url }}" alt="Conductive alignment in solid-state battery cathode composites (Science Advances 2025)" loading="lazy">
-    </div>
-    <div class="proj-card-body">
-      <div class="proj-context">Postdoc · with University of Delaware</div>
-      <h3 class="proj-card-title"><a href="{{ '/projects/3_project/' | relative_url }}">Solid-State Battery Multiphysics</a></h3>
-      <p>
-        Electric double-layer and multiphysics models revealing how conductive alignment enhances cathode composites, and guiding ultrasonic healing of solid-state
-        batteries.
-      </p>
-      <div class="method-tags">
-        <span class="method-tag">Multiphysics</span><span class="method-tag">Electrochemistry</span><span class="method-tag">COMSOL</span>
-      </div>
-      <div class="proj-links">
-        <a class="proj-btn" href="https://doi.org/10.1126/sciadv.adr4292" target="_blank" rel="noopener">Sci. Adv. 2025</a>
-        <a class="proj-btn" href="https://doi.org/10.1002/aenm.202405026" target="_blank" rel="noopener">Adv. Energy Mater. 2025</a>
-        <a class="proj-btn" href="{{ '/projects/3_project/' | relative_url }}">Details</a>
-      </div>
-    </div>
-  </article>
-
   <article class="proj-card">
     <div class="proj-figure">
       <img src="{{ '/assets/img/projects/gradient-grains.svg' | relative_url }}" alt="Schematic of a gradient-grained microstructure, fine grains near the surface and coarse grains below" loading="lazy">
@@ -280,7 +297,7 @@ nav_order: 3
   /* Other projects: image cards. */
   .proj-grid {
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 1.25rem;
   }
   .proj-card {
@@ -353,11 +370,6 @@ nav_order: 3
     margin-top: auto;
   }
 
-  @media (max-width: 991.98px) {
-    .proj-grid {
-      grid-template-columns: repeat(2, 1fr);
-    }
-  }
   @media (max-width: 767.98px) {
     .program {
       grid-template-columns: 1fr;
