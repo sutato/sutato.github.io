@@ -31,9 +31,10 @@
 @use "teachings";
 @use "typograms";
 
-// CV page fixes (local addition, not in the gem's file):
-// the theme has no Bootstrap list-group styles, so entries showed list bullets,
-// and the gem's `.date-column` transform pushed the date badge out of line with the entry title.
+// CV page fixes (local addition, not in the gem's file).
+// The theme has no Bootstrap list-group styles, so entries showed list bullets; the gem's 2/12 date
+// column (~76px) is narrower than a "2022.05 - 2023.06" badge, so a non-wrapping location stretched
+// it and each badge centered on its own location; and the generic table rule drew a line above dates.
 .cv .list-group {
   list-style: none;
   padding-left: 0;
@@ -44,8 +45,23 @@
   padding: 0.75rem 0;
 }
 
-.cv .date-column {
+// Date column: fixed width, left-aligned, so every badge starts at the same x.
+.cv .list-group-item > .row > .col-md-2 {
+  width: auto;
   transform: none;
+  text-align: left;
+}
+
+@media (min-width: 768px) {
+  .cv .list-group-item > .row > .col-md-2 {
+    flex: 0 0 170px;
+    max-width: 170px;
+  }
+
+  .cv .list-group-item > .row > .col-md-10 {
+    flex: 1 1 0;
+    max-width: none;
+  }
 }
 
 .cv .list-group-item .table-cv {
@@ -54,7 +70,13 @@
 
 .cv .list-group-item .table-cv td {
   padding: 0;
+  border-top: 0;
   vertical-align: top;
+}
+
+.cv .list-group-item p.location {
+  white-space: normal;
+  margin: 0.3rem 0 0;
 }
 
 // Same height as the entry title's line box (h6: 1rem font, line-height 1.2),
@@ -64,7 +86,7 @@
   align-items: center;
   justify-content: center;
   height: 1.2rem;
-  padding: 0 0.4em;
+  padding: 0 0.5em;
   line-height: 1;
   vertical-align: top;
 }
