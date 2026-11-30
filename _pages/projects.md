@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Funded research programs in battery manufacturing and metal additive manufacturing.
+description: Funded research programs in battery manufacturing and additive manufacturing.
 nav: true
 nav_order: 3
 ---
@@ -19,7 +19,7 @@ nav_order: 3
     <div class="program-head">
       <span class="program-agency">DARPA SURGE Program</span>
       <span class="program-funding">Funded $10.3M</span>
-      <span class="program-area">Metal additive manufacturing</span>
+      <span class="program-area">Additive manufacturing</span>
     </div>
     <h3 class="program-title">Predictive Real-time Intelligence for Metallic Endurance</h3>
     <dl class="program-facts">
