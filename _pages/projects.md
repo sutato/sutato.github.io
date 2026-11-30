@@ -12,9 +12,9 @@ nav_order: 3
 <h2 class="proj-section">Funded research programs</h2>
 
 <article class="program">
-  <a class="program-figure" href="https://sites.google.com/umich.edu/surge/home" target="_blank" rel="noopener">
+  <div class="program-figure">
     <img src="{{ '/assets/img/projects/darpa-surge-prime.png' | relative_url }}" alt="DARPA SURGE project overview: real-time monitoring, microstructure twin, and microstructure-based life prediction with experimental validation" loading="lazy">
-  </a>
+  </div>
   <div class="program-body">
     <div class="program-head">
       <span class="program-agency">DARPA SURGE Program</span>
@@ -49,9 +49,9 @@ nav_order: 3
 </article>
 
 <article class="program">
-  <a class="program-figure" href="https://hpc4energyinnovation.llnl.gov/" target="_blank" rel="noopener">
+  <div class="program-figure">
     <img src="{{ '/assets/img/projects/doe-hpc4ei-drying.png' | relative_url }}" alt="Electrode drying process and the three-step computational framework: CGMD mixing and solvent loss, multiphysics binder migration, and CGMD bonding" loading="lazy">
-  </a>
+  </div>
   <div class="program-body">
     <div class="program-head">
       <span class="program-agency">DOE Program</span>
@@ -87,9 +87,9 @@ nav_order: 3
 
 <div class="proj-grid">
   <article class="proj-card">
-    <a class="proj-figure" href="{{ '/projects/3_project/' | relative_url }}">
+    <div class="proj-figure">
       <img src="{{ '/assets/img/publication_preview/sciadv2025.png' | relative_url }}" alt="Conductive alignment in solid-state battery cathode composites (Science Advances 2025)" loading="lazy">
-    </a>
+    </div>
     <div class="proj-card-body">
       <div class="proj-context">Postdoc · with University of Delaware</div>
       <h3 class="proj-card-title"><a href="{{ '/projects/3_project/' | relative_url }}">Solid-State Battery Multiphysics</a></h3>
@@ -109,9 +109,9 @@ nav_order: 3
   </article>
 
   <article class="proj-card">
-    <a class="proj-figure" href="{{ '/projects/4_project/' | relative_url }}">
+    <div class="proj-figure">
       <img src="{{ '/assets/img/projects/gradient-grains.svg' | relative_url }}" alt="Schematic of a gradient-grained microstructure, fine grains near the surface and coarse grains below" loading="lazy">
-    </a>
+    </div>
     <div class="proj-card-body">
       <div class="proj-context">Postdoc · with Los Alamos National Laboratory &amp; Michigan State University</div>
       <h3 class="proj-card-title"><a href="{{ '/projects/4_project/' | relative_url }}">FFT Crystal Plasticity + Phase Field</a></h3>
@@ -127,9 +127,9 @@ nav_order: 3
   </article>
 
   <article class="proj-card">
-    <a class="proj-figure" href="{{ '/projects/6_project/' | relative_url }}">
+    <div class="proj-figure">
       <img src="{{ '/assets/img/publication_preview/ijms2021.gif' | relative_url }}" alt="Powder flow from a coaxial nozzle in directed energy deposition (Int. J. Mech. Sci. 2021)" loading="lazy">
-    </a>
+    </div>
     <div class="proj-card-body">
       <div class="proj-context">Ph.D. research · Dalian University of Technology, 2018–2022</div>
       <h3 class="proj-card-title"><a href="{{ '/projects/6_project/' | relative_url }}">Powder Flow and Thermal Modeling in Metal AM</a></h3>
@@ -190,11 +190,6 @@ nav_order: 3
     max-width: 100%;
     max-height: 100%;
     object-fit: contain;
-    transition: transform 0.25s ease;
-  }
-  .program-figure:hover img,
-  .proj-figure:hover img {
-    transform: scale(1.04);
   }
   .program-head {
     display: flex;
