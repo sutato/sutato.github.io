@@ -1,6 +1,7 @@
 ---
 # Local override of al_folio_core's assets/css/main.scss (v1.0.15).
-# Identical to the gem's file except for the accent colors passed to "variables".
+# Identical to the gem's file except for the accent colors passed to "variables"
+# and the CV page fixes appended at the end.
 ---
 @charset "utf-8";
 
@@ -29,3 +30,30 @@
 @use "tabs";
 @use "teachings";
 @use "typograms";
+
+// CV page fixes (local addition, not in the gem's file):
+// the theme has no Bootstrap list-group styles, so entries showed list bullets,
+// and the gem's `.date-column` transform pushed the date badge out of line with the entry title.
+.cv .list-group {
+  list-style: none;
+  padding-left: 0;
+  margin-bottom: 0;
+}
+
+.cv .list-group-item {
+  padding: 0.75rem 0;
+}
+
+.cv .date-column {
+  transform: none;
+}
+
+.cv .list-group-item .table-cv td {
+  padding: 0;
+  vertical-align: top;
+}
+
+.cv .list-group-item .badge {
+  vertical-align: top;
+  margin-top: 0.15rem;
+}
