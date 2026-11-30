@@ -9,8 +9,6 @@ nav_order: 3
 
 <div class="proj-page">
 
-<h2 class="proj-section">Funded research programs</h2>
-
 <article class="program">
   <div class="program-figure">
     <img src="{{ '/assets/img/projects/darpa-surge-prime.png' | relative_url }}" alt="DARPA SURGE project overview: real-time monitoring, microstructure twin, and microstructure-based life prediction with experimental validation" loading="lazy">
@@ -122,8 +120,6 @@ nav_order: 3
   </div>
 </article>
 
-<h2 class="proj-section proj-section-spaced">Collaborations</h2>
-
 <div class="collab-grid">
   <img src="{{ '/assets/img/projects/collab-university.png' | relative_url }}" alt="University collaboration: University of Michigan, University of Delaware, Texas A&amp;M University, and University of California San Diego" loading="lazy">
   <img src="{{ '/assets/img/projects/collab-national-lab.png' | relative_url }}" alt="National laboratory collaboration: Los Alamos, Argonne, and Pacific Northwest National Laboratories" loading="lazy">
@@ -133,13 +129,6 @@ nav_order: 3
 </div>
 
 <style>
-  .proj-section {
-    font-size: 1.25rem;
-    font-weight: 600;
-    margin: 0 0 1.1rem;
-    padding-bottom: 0.4rem;
-    border-bottom: 1px solid var(--global-divider-color);
-  }
 
   /* Funded programs: figure on the left, facts on the right. */
   .program {
@@ -257,10 +246,8 @@ nav_order: 3
     text-decoration: underline;
   }
 
-  .proj-section-spaced {
-    margin-top: 2.5rem;
-  }
   .collab-grid {
+    margin-top: 2rem;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
