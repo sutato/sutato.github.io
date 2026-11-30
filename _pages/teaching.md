@@ -6,10 +6,6 @@ nav: true
 nav_order: 4
 ---
 
-## Presentations
-
-Selected conference presentations, invited talks, seminars, and research presentations related to **battery manufacturing**, **additive manufacturing**, **computational materials science**, and **physics-informed AI**.
-
 ### 2026
 
 - **X. Yao**, et al. _A Gaussian Process-Assisted Phase-Field Framework for Physics-Informed Prediction of Grain Structure Evolution in Laser Powder Bed Fusion._
