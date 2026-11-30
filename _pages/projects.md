@@ -9,12 +9,6 @@ nav_order: 3
 
 <div class="proj-page">
 
-<div class="collab-grid">
-  <img src="{{ '/assets/img/projects/collab-university.png' | relative_url }}" alt="University collaboration: University of Michigan, University of Delaware, Texas A&amp;M University, and University of California San Diego">
-  <img src="{{ '/assets/img/projects/collab-national-lab.png' | relative_url }}" alt="National laboratory collaboration: Los Alamos, Argonne, and Pacific Northwest National Laboratories">
-  <img src="{{ '/assets/img/projects/collab-industry.png' | relative_url }}" alt="Industry collaboration: General Motors, AlphaSTAR, and a third industry partner">
-</div>
-
 <article class="program">
   <div class="program-figure">
     <img src="{{ '/assets/img/projects/darpa-surge-prime.png' | relative_url }}" alt="DARPA SURGE project overview: real-time monitoring, microstructure twin, and microstructure-based life prediction with experimental validation" loading="lazy">
@@ -125,6 +119,12 @@ nav_order: 3
     </dl>
   </div>
 </article>
+
+<div class="collab-grid">
+  <img src="{{ '/assets/img/projects/collab-university.png' | relative_url }}" alt="University collaboration: University of Michigan, University of Delaware, Texas A&amp;M University, and University of California San Diego" loading="lazy">
+  <img src="{{ '/assets/img/projects/collab-national-lab.png' | relative_url }}" alt="National laboratory collaboration: Los Alamos, Argonne, and Pacific Northwest National Laboratories" loading="lazy">
+  <img src="{{ '/assets/img/projects/collab-industry.png' | relative_url }}" alt="Industry collaboration: General Motors, AlphaSTAR, and a third industry partner" loading="lazy">
+</div>
 
 </div>
 
@@ -247,7 +247,7 @@ nav_order: 3
   }
 
   .collab-grid {
-    margin-bottom: 1.75rem;
+    margin-top: 2rem;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 1rem;
@@ -261,7 +261,7 @@ nav_order: 3
     .collab-grid {
       grid-template-columns: 1fr;
       max-width: 521px;
-      margin: 0 auto 1.75rem;
+      margin: 0 auto;
     }
   }
   @media (max-width: 767.98px) {
