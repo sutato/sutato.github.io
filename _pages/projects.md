@@ -2,7 +2,7 @@
 layout: page
 title: projects
 permalink: /projects/
-description: Funded research programs in battery manufacturing and additive manufacturing.
+description: Selected research projects highlighting my contributions to physics-based modeling and AI-driven advanced manufacturing.
 nav: true
 nav_order: 3
 ---
