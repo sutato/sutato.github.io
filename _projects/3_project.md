@@ -16,4 +16,4 @@ Projects include modeling how conductive alignment enhances cathode utilization 
 
 **Research goal:** connect processing conditions and mesoscale structure to electrochemical performance and reliability.
 
-**Program context:** DOE-funded project (2022–2025), _Coal-Derived Carbon Composites for Advanced Additive Manufacturing_, in collaboration with the University of Delaware.
+**Program context:** DOE-funded project, _Coal-Derived Carbon Composites for Advanced Additive Manufacturing_, in collaboration with the University of Delaware.

@@ -56,19 +56,21 @@ nav_order: 3
     <div class="program-head">
       <span class="program-agency">DOE Program</span>
       <span class="program-funding">Funded $1.25M</span>
-      <span class="program-area">2022–2025</span>
       <span class="program-area">Battery manufacturing</span>
       <span class="program-area">Additive manufacturing</span>
     </div>
     <h3 class="program-title">Coal-Derived Carbon Composites for Advanced Additive Manufacturing</h3>
     <dl class="program-facts">
-      <dt>Sponsor</dt>
-      <dd>U.S. Department of Energy (DOE)</dd>
+      <dt>Goal</dt>
+      <dd>To develop coal-derived carbon composite materials for high-performance 3D printing, enabling sustainable and value-added utilization of coal waste.</dd>
       <dt>Contribution</dt>
       <dd>
         Physics-based computational modeling of conductive filler alignment and microstructure–property relationships in extrusion-based additive manufacturing of
         solid-state battery electrodes.
+        <span class="program-tools">COMSOL</span>
       </dd>
+      <dt>Outcome</dt>
+      <dd>Electric double-layer model of conductive filler alignment, 1 published paper.</dd>
       <dt>Collaborators</dt>
       <dd>University of Delaware</dd>
     </dl>
