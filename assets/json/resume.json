@@ -61,6 +61,13 @@
       "summary": "Developed coarse-grained molecular dynamics and coupled heat/mass-transfer models for lithium-ion electrode drying and binder migration."
     }
   ],
+  "volunteer": [
+    {
+      "organization": "41 manuscript reviews for international journals",
+      "position": "Peer Reviewer",
+      "summary": "Journal of Manufacturing Processes, Additive Manufacturing, Journal of Energy Storage, Applied Thermal Engineering, Aerospace Science and Technology, Optics & Laser Technology."
+    }
+  ],
   "awards": [
     {
       "title": "Institute for Energy Solutions Fellow",
@@ -81,6 +88,15 @@
       "title": "National Scholarship for Doctoral Students (ranked 8 of 542)",
       "date": "2021",
       "awarder": "National Scholarship Program, China"
+    }
+  ],
+  "publications": [
+    {
+      "title": "Tempo-Spatial Manipulation of Ultrasonics for a Solid-State Battery",
+      "publisher": "United States Patent and Trademark Office",
+      "releaseDate": "2025",
+      "url": "https://patents.google.com/patent/US20250266420A1",
+      "summary": "U.S. Patent Application Publication US 2025/0266420 A1. Co-inventor."
     }
   ],
   "skills": [
