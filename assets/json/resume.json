@@ -83,6 +83,46 @@
       "awarder": "National Scholarship Program, China"
     }
   ],
+  "service": [
+    {
+      "position": "Additive Manufacturing",
+      "name": "15 journals",
+      "url": "https://orcid.org/0000-0003-4824-8526",
+      "journals": [
+        "Additive Manufacturing",
+        "Aerospace Science and Technology",
+        "Aerotecnica Missili & Spazio",
+        "Applied Thermal Engineering",
+        "International Journal of Cast Metals Research",
+        "International Journal of Computational Methods",
+        "Journal of Manufacturing Processes",
+        "Journal of Materials Research",
+        "Journal of Materials Research and Technology",
+        "Lasers in Manufacturing and Materials Processing",
+        "Materials & Design",
+        "Materials Letters",
+        "Optics & Laser Technology",
+        "Particuology",
+        "Scientific Reports"
+      ]
+    },
+    {
+      "position": "Battery Manufacturing",
+      "name": "9 journals",
+      "url": "https://orcid.org/0000-0003-4824-8526",
+      "journals": [
+        "Advanced Powder Technology",
+        "Energy Storage Materials",
+        "International Journal of Electrochemical Science",
+        "Journal of Cleaner Production",
+        "Journal of Energy Storage",
+        "Journal of Power Sources",
+        "Next Materials",
+        "Powder Technology",
+        "Resources, Conservation and Recycling"
+      ]
+    }
+  ],
   "skills": [
     {
       "name": "Computational Modeling",
@@ -134,9 +174,25 @@
     }
   ],
   "interests": [
-    { "name": "Basketball", "icon": "fa-solid fa-basketball", "keywords": ["Basketball"] },
-    { "name": "Camping", "icon": "fa-solid fa-campground", "keywords": ["Camping"] },
-    { "name": "Hiking", "icon": "fa-solid fa-person-hiking", "keywords": ["Hiking"] },
-    { "name": "Snowboarding", "icon": "fa-solid fa-person-snowboarding", "keywords": ["Snowboarding"] }
+    {
+      "name": "Basketball",
+      "icon": "fa-solid fa-basketball",
+      "keywords": ["Basketball"]
+    },
+    {
+      "name": "Camping",
+      "icon": "fa-solid fa-campground",
+      "keywords": ["Camping"]
+    },
+    {
+      "name": "Hiking",
+      "icon": "fa-solid fa-person-hiking",
+      "keywords": ["Hiking"]
+    },
+    {
+      "name": "Snowboarding",
+      "icon": "fa-solid fa-person-snowboarding",
+      "keywords": ["Snowboarding"]
+    }
   ]
 }
