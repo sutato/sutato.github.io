@@ -1,4 +1,4 @@
-# Adds a "Professional Service" card to the CV page, right after Awards.
+# Adds a "Service" card to the CV page, right after Awards.
 # al_folio_cv's JSON Resume renderer has a fixed set of sections, so the entries live under the
 # custom "service" key of assets/json/resume.json and are injected into the rendered page here.
 require "cgi"
@@ -14,7 +14,12 @@ module XinxinCvService
     start = entry["startDate"].to_s.split("-").first
     date = start ? "#{start} - #{entry['endDate'].to_s.split('-').first || 'Present'}" : nil
     title = entry["url"] ? %(<a href="#{h(entry['url'])}">#{h(entry['position'])}</a>) : h(entry["position"])
-    journals = Array(entry["journals"]).map { |j| "<li>#{h(j)}</li>" }.join
+    journals = Array(entry["journals"]).map do |j|
+      next "<li>#{h(j)}</li>" unless j.is_a?(Hash)
+
+      count = j["reviews"] ? %(&nbsp;<span class="service-count">(#{h(j['reviews'])})</span>) : ""
+      "<li>#{h(j['name'])}#{count}</li>"
+    end.join
     body = <<~HTML
       <h6 class="title font-weight-bold#{date ? ' ml-1 ml-md-4' : ''}">#{title}#{entry['name'] ? %(<span class="service-note">#{h(entry['name'])}</span>) : ""}</h6>
       #{entry['summary'] ? %(<h6 class="#{date ? 'ml-1 ml-md-4' : ''}" style="font-size: 0.95rem; font-style: italic">#{h(entry['summary'])}</h6>) : ""}
@@ -39,10 +44,10 @@ module XinxinCvService
 
   def card_html(entries)
     <<~HTML
-      <!-- Professional Service -->
-      <a class="anchor" id="professional-service"></a>
+      <!-- Service -->
+      <a class="anchor" id="service"></a>
       <div class="card mt-3 p-3">
-        <h3 class="card-title font-weight-medium">Professional Service</h3>
+        <h3 class="card-title font-weight-medium">Service</h3>
         <div>
           <ul class="card-text font-weight-light list-group list-group-flush">
             #{entries.map { |e| entry_html(e) }.join}

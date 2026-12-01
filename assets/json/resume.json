@@ -86,40 +86,112 @@
   "service": [
     {
       "position": "Additive Manufacturing",
-      "name": "15 journals",
+      "name": "34 reviews · 15 journals",
       "url": "https://orcid.org/0000-0003-4824-8526",
       "journals": [
-        "Additive Manufacturing",
-        "Aerospace Science and Technology",
-        "Aerotecnica Missili & Spazio",
-        "Applied Thermal Engineering",
-        "International Journal of Cast Metals Research",
-        "International Journal of Computational Methods",
-        "Journal of Manufacturing Processes",
-        "Journal of Materials Research",
-        "Journal of Materials Research and Technology",
-        "Lasers in Manufacturing and Materials Processing",
-        "Materials & Design",
-        "Materials Letters",
-        "Optics & Laser Technology",
-        "Particuology",
-        "Scientific Reports"
+        {
+          "name": "Journal of Manufacturing Processes",
+          "reviews": 7
+        },
+        {
+          "name": "Optics & Laser Technology",
+          "reviews": 5
+        },
+        {
+          "name": "Aerospace Science and Technology",
+          "reviews": 4
+        },
+        {
+          "name": "Additive Manufacturing",
+          "reviews": 2
+        },
+        {
+          "name": "Applied Thermal Engineering",
+          "reviews": 2
+        },
+        {
+          "name": "International Journal of Computational Methods",
+          "reviews": 2
+        },
+        {
+          "name": "Journal of Materials Research",
+          "reviews": 2
+        },
+        {
+          "name": "Journal of Materials Research and Technology",
+          "reviews": 2
+        },
+        {
+          "name": "Particuology",
+          "reviews": 2
+        },
+        {
+          "name": "Aerotecnica Missili & Spazio",
+          "reviews": 1
+        },
+        {
+          "name": "International Journal of Cast Metals Research",
+          "reviews": 1
+        },
+        {
+          "name": "Lasers in Manufacturing and Materials Processing",
+          "reviews": 1
+        },
+        {
+          "name": "Materials & Design",
+          "reviews": 1
+        },
+        {
+          "name": "Materials Letters",
+          "reviews": 1
+        },
+        {
+          "name": "Scientific Reports",
+          "reviews": 1
+        }
       ]
     },
     {
       "position": "Battery Manufacturing",
-      "name": "9 journals",
+      "name": "26 reviews · 9 journals",
       "url": "https://orcid.org/0000-0003-4824-8526",
       "journals": [
-        "Advanced Powder Technology",
-        "Energy Storage Materials",
-        "International Journal of Electrochemical Science",
-        "Journal of Cleaner Production",
-        "Journal of Energy Storage",
-        "Journal of Power Sources",
-        "Next Materials",
-        "Powder Technology",
-        "Resources, Conservation and Recycling"
+        {
+          "name": "Journal of Energy Storage",
+          "reviews": 12
+        },
+        {
+          "name": "Next Materials",
+          "reviews": 3
+        },
+        {
+          "name": "Advanced Powder Technology",
+          "reviews": 2
+        },
+        {
+          "name": "Journal of Cleaner Production",
+          "reviews": 2
+        },
+        {
+          "name": "Powder Technology",
+          "reviews": 2
+        },
+        {
+          "name": "Resources, Conservation and Recycling",
+          "reviews": 2
+        },
+        {
+          "name": "Energy Storage Materials",
+          "reviews": 1
+        },
+        {
+          "name": "International Journal of Electrochemical Science",
+          "reviews": 1
+        },
+        {
+          "name": "Journal of Power Sources",
+          "reviews": 1
+        }
       ]
     }
   ],
