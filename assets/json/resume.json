@@ -86,24 +86,36 @@
   "service": [
     {
       "position": "Additive Manufacturing",
-      "name": "34 reviews · 15 journals",
+      "name": "45 reviews · 15 journals",
       "url": "https://orcid.org/0000-0003-4824-8526",
       "journals": [
         {
           "name": "Journal of Manufacturing Processes",
-          "reviews": 7
+          "reviews": 10
+        },
+        {
+          "name": "Aerospace Science and Technology",
+          "reviews": 6
         },
         {
           "name": "Optics & Laser Technology",
           "reviews": 5
         },
         {
-          "name": "Aerospace Science and Technology",
+          "name": "Particuology",
           "reviews": 4
         },
         {
           "name": "Additive Manufacturing",
-          "reviews": 2
+          "reviews": 3
+        },
+        {
+          "name": "Journal of Materials Research",
+          "reviews": 3
+        },
+        {
+          "name": "Journal of Materials Research and Technology",
+          "reviews": 3
         },
         {
           "name": "Applied Thermal Engineering",
@@ -114,15 +126,7 @@
           "reviews": 2
         },
         {
-          "name": "Journal of Materials Research",
-          "reviews": 2
-        },
-        {
-          "name": "Journal of Materials Research and Technology",
-          "reviews": 2
-        },
-        {
-          "name": "Particuology",
+          "name": "Scientific Reports",
           "reviews": 2
         },
         {
@@ -143,10 +147,6 @@
         },
         {
           "name": "Materials Letters",
-          "reviews": 1
-        },
-        {
-          "name": "Scientific Reports",
           "reviews": 1
         }
       ]
