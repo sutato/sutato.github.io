@@ -30,32 +30,4 @@ My research focuses on **physics-based and AI-accelerated multiscale modeling** 
 
 - **Battery Manufacturing:** Physics-based modeling of conventional wet electrode manufacturing, including particle mixing and electrode drying, as well as dry electrode manufacturing, with an emphasis on PTFE fibrillation, particle–fibril interactions, and microstructure formation.
 
-<style>
-  /* Selected papers: the title links to the DOI, so the DOI button is removed. */
-  .publications .title a {
-    color: inherit;
-  }
-  .publications .title a:hover {
-    color: var(--global-theme-color);
-    text-decoration: underline;
-  }
-</style>
-
-<script>
-  document.addEventListener("DOMContentLoaded", function () {
-    document.querySelectorAll(".publications .bibliography > li").forEach(function (li) {
-      var title = li.querySelector(".title");
-      var doi = li.querySelector('.links a[href*="doi.org/"]');
-      if (!title || !doi) return;
-      var link = document.createElement("a");
-      link.href = doi.href;
-      link.target = "_blank";
-      link.rel = "external nofollow noopener";
-      while (title.firstChild) link.appendChild(title.firstChild);
-      title.appendChild(link);
-      var links = doi.parentNode;
-      doi.remove();
-      if (!links.querySelector("a, button")) links.remove();
-    });
-  });
-</script>
+{% include selected_papers_doi_links.liquid %}

@@ -1,0 +1,255 @@
+{
+  "education": [
+    {
+      "institution": "密歇根大学（美国密歇根州迪尔伯恩）",
+      "url": "https://me.engin.umich.edu/",
+      "studyType": "机械工程 联合培养博士",
+      "startDate": "2022.05",
+      "endDate": "2023.06"
+    },
+    {
+      "institution": "大连理工大学（辽宁大连）",
+      "url": "https://www.dlut.edu.cn/",
+      "studyType": "工程力学 博士",
+      "startDate": "2018.09",
+      "endDate": "2022.05"
+    },
+    {
+      "institution": "大连理工大学（辽宁大连）",
+      "url": "https://www.dlut.edu.cn/",
+      "studyType": "工程力学 硕士",
+      "startDate": "2016.09",
+      "endDate": "2018.06"
+    },
+    {
+      "institution": "武汉科技大学（湖北武汉）",
+      "url": "https://www.wust.edu.cn/",
+      "studyType": "工程力学 学士",
+      "startDate": "2012.09",
+      "endDate": "2016.06"
+    }
+  ],
+  "work": [
+    {
+      "name": "密歇根大学 机械工程系",
+      "position": "助理研究科学家（Assistant Research Scientist）",
+      "url": "https://me.engin.umich.edu/",
+      "startDate": "2026.09",
+      "summary": "开发面向电池制造、增材制造及工艺–结构–性能预测的多尺度物理建模与 AI 加速模型。"
+    },
+    {
+      "name": "密歇根大学 机械工程系",
+      "position": "博士后研究员",
+      "url": "https://me.engin.umich.edu/",
+      "startDate": "2023.06",
+      "endDate": "2026.09",
+      "summary": "开发 CALPHAD 耦合相场模型、FFT 晶体塑性模型及电池制造多尺度模型，并构建高斯过程代理模型，计算速度提升约 100 倍。"
+    },
+    {
+      "name": "通用汽车技术中心 研发部",
+      "position": "研究实习生",
+      "url": "https://www.gm.com/",
+      "startDate": "2024.01",
+      "endDate": "2025.09",
+      "summary": "开发粗粒化分子动力学模型及传热传质耦合模型，研究锂离子电池电极干燥与粘结剂迁移。"
+    }
+  ],
+  "awards": [
+    {
+      "title": "能源解决方案研究所（IES）Fellow",
+      "date": "2026",
+      "awarder": "密歇根大学"
+    },
+    {
+      "title": "优秀博士学位论文",
+      "date": "2024",
+      "awarder": "大连理工大学"
+    },
+    {
+      "title": "学术之星提名（201 人中排名第 3）",
+      "date": "2022",
+      "awarder": "大连理工大学"
+    },
+    {
+      "title": "博士研究生国家奖学金（542 人中排名第 8）",
+      "date": "2021",
+      "awarder": "国家奖学金评审委员会"
+    }
+  ],
+  "service": [
+    {
+      "position": "增材制造",
+      "name": "审稿 45 次 · 15 种期刊",
+      "url": "https://orcid.org/0000-0003-4824-8526",
+      "journals": [
+        {
+          "name": "Journal of Manufacturing Processes",
+          "reviews": 10
+        },
+        {
+          "name": "Aerospace Science and Technology",
+          "reviews": 6
+        },
+        {
+          "name": "Optics & Laser Technology",
+          "reviews": 5
+        },
+        {
+          "name": "Particuology",
+          "reviews": 4
+        },
+        {
+          "name": "Additive Manufacturing",
+          "reviews": 3
+        },
+        {
+          "name": "Journal of Materials Research",
+          "reviews": 3
+        },
+        {
+          "name": "Journal of Materials Research and Technology",
+          "reviews": 3
+        },
+        {
+          "name": "Applied Thermal Engineering",
+          "reviews": 2
+        },
+        {
+          "name": "International Journal of Computational Methods",
+          "reviews": 2
+        },
+        {
+          "name": "Scientific Reports",
+          "reviews": 2
+        },
+        {
+          "name": "Aerotecnica Missili & Spazio",
+          "reviews": 1
+        },
+        {
+          "name": "International Journal of Cast Metals Research",
+          "reviews": 1
+        },
+        {
+          "name": "Lasers in Manufacturing and Materials Processing",
+          "reviews": 1
+        },
+        {
+          "name": "Materials & Design",
+          "reviews": 1
+        },
+        {
+          "name": "Materials Letters",
+          "reviews": 1
+        }
+      ]
+    },
+    {
+      "position": "电池制造",
+      "name": "审稿 26 次 · 9 种期刊",
+      "url": "https://orcid.org/0000-0003-4824-8526",
+      "journals": [
+        {
+          "name": "Journal of Energy Storage",
+          "reviews": 12
+        },
+        {
+          "name": "Next Materials",
+          "reviews": 3
+        },
+        {
+          "name": "Advanced Powder Technology",
+          "reviews": 2
+        },
+        {
+          "name": "Journal of Cleaner Production",
+          "reviews": 2
+        },
+        {
+          "name": "Powder Technology",
+          "reviews": 2
+        },
+        {
+          "name": "Resources, Conservation and Recycling",
+          "reviews": 2
+        },
+        {
+          "name": "Energy Storage Materials",
+          "reviews": 1
+        },
+        {
+          "name": "International Journal of Electrochemical Science",
+          "reviews": 1
+        },
+        {
+          "name": "Journal of Power Sources",
+          "reviews": 1
+        }
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "name": "计算建模",
+      "icon": "fa-solid fa-gears",
+      "keywords": ["多物理场建模", "相场模拟", "CFD–DEM", "分子动力学", "晶体塑性", "传热传质", "CALPHAD"]
+    },
+    {
+      "name": "电池制造",
+      "icon": "fa-solid fa-battery-full",
+      "keywords": ["电极干燥", "粘结剂迁移", "颗粒解析微观结构", "固态电池"]
+    },
+    {
+      "name": "增材制造",
+      "icon": "fa-solid fa-industry",
+      "keywords": ["激光粉末床熔融", "定向能量沉积", "凝固", "晶粒生长"]
+    },
+    {
+      "name": "物理信息 AI",
+      "icon": "fa-solid fa-brain",
+      "keywords": ["高斯过程回归与分类", "代理模型", "不确定性量化"]
+    },
+    {
+      "name": "编程语言",
+      "icon": "fa-solid fa-keyboard",
+      "keywords": ["Fortran", "Python", "MATLAB", "OpenMP"]
+    },
+    {
+      "name": "软件与工具",
+      "icon": "fa-solid fa-computer",
+      "keywords": ["COMSOL Multiphysics", "ANSYS Fluent", "LAMMPS", "EDEM", "Thermo-Calc", "Abaqus", "FLOW-3D"]
+    }
+  ],
+  "languages": [
+    {
+      "language": "中文",
+      "fluency": "母语"
+    },
+    {
+      "language": "英语",
+      "fluency": "专业工作水平"
+    }
+  ],
+  "interests": [
+    {
+      "name": "篮球",
+      "icon": "fa-solid fa-basketball",
+      "keywords": ["篮球"]
+    },
+    {
+      "name": "露营",
+      "icon": "fa-solid fa-campground",
+      "keywords": ["露营"]
+    },
+    {
+      "name": "徒步",
+      "icon": "fa-solid fa-person-hiking",
+      "keywords": ["徒步"]
+    },
+    {
+      "name": "单板滑雪",
+      "icon": "fa-solid fa-person-snowboarding",
+      "keywords": ["单板滑雪"]
+    }
+  ]
+}

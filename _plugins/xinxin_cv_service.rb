@@ -42,12 +42,12 @@ module XinxinCvService
     HTML
   end
 
-  def card_html(entries)
+  def card_html(entries, heading = "Service")
     <<~HTML
       <!-- Service -->
       <a class="anchor" id="service"></a>
       <div class="card mt-3 p-3">
-        <h3 class="card-title font-weight-medium">Service</h3>
+        <h3 class="card-title font-weight-medium">#{h(heading)}</h3>
         <div>
           <ul class="card-text font-weight-light list-group list-group-flush">
             #{entries.map { |e| entry_html(e) }.join}
@@ -61,11 +61,12 @@ end
 Jekyll::Hooks.register :pages, :post_render do |page|
   next unless page.data["layout"] == "cv" && page.data["cv_format"] == "jsonresume"
 
-  entries = page.site.data.dig("resume", "service")
+  # A page with `resume_data` (the Chinese CV) reads its own data set; see xinxin_cv_zh.rb.
+  entries = page.site.data.dig(page.data["resume_data"] || "resume", "service")
   next if entries.nil? || entries.empty?
 
   marker = '<a class="anchor" id="skills"></a>'
-  card = XinxinCvService.card_html(entries)
+  card = XinxinCvService.card_html(entries, page.data["lang"] == "zh" ? "审稿服务" : "Service")
   page.output = if page.output.include?(marker)
                   page.output.sub(marker) { card + marker }
                 else

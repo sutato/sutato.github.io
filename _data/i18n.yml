@@ -1,0 +1,47 @@
+# Interface strings for the English and Chinese versions of the site.
+# A page is Chinese when its front matter has `lang: zh`; every other page is English.
+# Chinese pages live under /zh/ and mirror the English page at the same path without /zh.
+en:
+  name_html: <span class="font-weight-bold">Xinxin</span> <span class="font-weight-bold">Yao</span>
+  home_url: /
+  html_lang: en
+  switch_label: 中文
+  switch_title: 切换到中文
+  news: news
+  selected_publications: selected publications
+  date_format: "%b %d, %Y"
+  publications:
+    filter_aria: Filter publications by research area
+    all: All
+    battery_title: Battery Manufacturing
+    battery_short: Battery
+    battery_rest: " Manufacturing"
+    am_title: Additive Manufacturing
+    am_short: Additive
+    am_rest: " Manufacturing"
+    scholar_hl: en
+    selected: Selected publication
+    equal: Equal contribution
+    corresponding: Corresponding author
+zh:
+  name_html: <span class="font-weight-bold">姚欣欣</span>
+  home_url: /zh/
+  html_lang: zh-CN
+  switch_label: EN
+  switch_title: Switch to English
+  news: 新闻
+  selected_publications: 代表性论文
+  date_format: "%Y年%-m月%-d日"
+  publications:
+    filter_aria: 按研究方向筛选论文
+    all: 全部
+    battery_title: 电池制造
+    battery_short: 电池
+    battery_rest: 制造
+    am_title: 增材制造
+    am_short: 增材
+    am_rest: 制造
+    scholar_hl: zh-CN
+    selected: 代表性论文
+    equal: 共同第一作者
+    corresponding: 通讯作者

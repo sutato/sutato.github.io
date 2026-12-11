@@ -1,0 +1,42 @@
+{% comment %}
+  Local override of al_folio_core's _includes/news.liquid (v1.0.15).
+  Changes from the gem's file: on pages with `lang: zh`, an item's `zh` front-matter text (Markdown)
+  replaces its English text when present, and dates use the Chinese format from _data/i18n.yml.
+{% endcomment %}
+{% if page.lang == 'zh' %}{% assign news_lang = 'zh' %}{% else %}{% assign news_lang = 'en' %}{% endif %}
+<div class="news">
+  {% if site.news != blank %}
+    {% assign news_size = site.news | size %}
+    <div
+      class="table-responsive"
+      {% if include.limit and page.announcements.scrollable and news_size > 3 %}
+        style="max-height: 60vw"
+      {% endif %}
+    >
+      <table class="table table-sm table-borderless">
+        {% assign news = site.news | reverse %}
+        {% if include.limit and page.announcements.limit %}
+          {% assign news_limit = page.announcements.limit %}
+        {% else %}
+          {% assign news_limit = news_size %}
+        {% endif %}
+        {% for item in news limit: news_limit %}
+          <tr>
+            <th scope="row" style="width: 20%">{{ item.date | date: site.data.i18n[news_lang].date_format }}</th>
+            <td>
+              {% if news_lang == 'zh' and item.zh %}
+                {{ item.zh | markdownify | remove: '<p>' | remove: '</p>' | emojify }}
+              {% elsif item.inline %}
+                {{ item.content | remove: '<p>' | remove: '</p>' | emojify }}
+              {% else %}
+                <a class="news-title" href="{{ item.url | relative_url }}">{{ item.title }}</a>
+              {% endif %}
+            </td>
+          </tr>
+        {% endfor %}
+      </table>
+    </div>
+  {% else %}
+    <p>No news so far...</p>
+  {% endif %}
+</div>

@@ -137,3 +137,14 @@
 .cv .service-count { color: var(--global-text-color-light); }
 .cv a#service + .card .list-group-item { padding: 0.5rem 0; }
 @media (max-width: 575.98px) { .cv .service-journals { columns: 1; } }
+
+// Chinese pages (lang: zh). Chinese fonts have only regular and bold, so the theme's 300 body / 400 bold
+// both render as regular and bold text disappears: use 700 for bold, and name common Chinese system fonts
+// so the browser does not fall back to one without a bold face.
+:lang(zh) body {
+  font-family: Roboto, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", "Source Han Sans SC", sans-serif;
+}
+:lang(zh) strong,
+:lang(zh) b {
+  font-weight: 700;
+}

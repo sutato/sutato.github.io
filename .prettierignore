@@ -6,3 +6,6 @@ _data/citations.yml
 
 # Local override of al_folio_core main.scss; contains Liquid that Prettier cannot parse
 assets/css/main.scss
+
+# Inserted into the Markdown publications pages: indenting its HTML would turn lines into code blocks
+_includes/publications_page.liquid

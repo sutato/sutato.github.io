@@ -3,14 +3,17 @@ layout: default
 ---
 {% comment %}
   Local override of al_folio_core's _layouts/about.liquid (v1.0.15).
-  Identical to the gem's file except that the last name is bold too.
+  Changes from the gem's file: the last name is bold too, and pages with `lang: zh` get the
+  Chinese name, headings and links from _data/i18n.yml.
 {% endcomment %}
+{% if page.lang == 'zh' %}{% assign ui_lang = 'zh' %}{% else %}{% assign ui_lang = 'en' %}{% endif %}
+{% assign ui = site.data.i18n[ui_lang] %}
+{% if ui_lang == 'zh' %}{% assign url_prefix = '/zh' %}{% else %}{% assign url_prefix = '' %}{% endif %}
 <div class="post">
   <header class="post-header">
     <h1 class="post-title">
       {% if site.title == 'blank' %}
-        <span class="font-weight-bold">{{ site.first_name }}</span> {{ site.middle_name }}
-        <span class="font-weight-bold">{{ site.last_name }}</span>
+        {{ ui.name_html }}
       {% else %}
         {{ site.title }}
       {% endif %}
@@ -47,7 +50,7 @@ layout: default
     <!-- News -->
     {% if page.announcements and page.announcements.enabled %}
       <h2>
-        <a href="{{ '/news/' | relative_url }}" style="color: inherit">news</a>
+        <a href="{{ url_prefix | append: '/news/' | relative_url }}" style="color: inherit">{{ ui.news }}</a>
       </h2>
       {% include news.liquid limit=true %}
     {% endif %}
@@ -63,7 +66,7 @@ layout: default
     <!-- Selected papers -->
     {% if page.selected_papers %}
       <h2>
-        <a href="{{ '/publications/' | relative_url }}" style="color: inherit">selected publications</a>
+        <a href="{{ url_prefix | append: '/publications/' | relative_url }}" style="color: inherit">{{ ui.selected_publications }}</a>
       </h2>
       {% include selected_papers.liquid %}
     {% endif %}
