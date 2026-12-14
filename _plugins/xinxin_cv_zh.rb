@@ -26,9 +26,12 @@ module XinxinCvZh
     key if key && key != "resume" && page.site.data.key?(key)
   end
 
+  # The theme's sidebar script makes a heading's id from its Latin letters and digits only, so a
+  # Chinese heading would get an empty id and its sidebar link would go nowhere: give each one an id.
   def translate(html)
     HEADINGS.each do |en, zh|
-      html = html.gsub(%(<h3 class="card-title font-weight-medium">#{en}</h3>), %(<h3 class="card-title font-weight-medium">#{zh}</h3>))
+      html = html.gsub(%(<h3 class="card-title font-weight-medium">#{en}</h3>),
+                       %(<h3 id="cv-#{Jekyll::Utils.slugify(en)}" class="card-title font-weight-medium">#{zh}</h3>))
     end
     html.gsub(/(\d{4}(?:\.\d{2})?) - Present</, '\1 - 至今<')
   end

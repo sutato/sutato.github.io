@@ -42,12 +42,13 @@ module XinxinCvService
     HTML
   end
 
-  def card_html(entries, heading = "Service")
+  # heading_id: needed for a heading without Latin letters, whose id the theme's sidebar script leaves empty.
+  def card_html(entries, heading = "Service", heading_id = nil)
     <<~HTML
       <!-- Service -->
       <a class="anchor" id="service"></a>
       <div class="card mt-3 p-3">
-        <h3 class="card-title font-weight-medium">#{h(heading)}</h3>
+        <h3#{heading_id ? %( id="#{h(heading_id)}") : ""} class="card-title font-weight-medium">#{h(heading)}</h3>
         <div>
           <ul class="card-text font-weight-light list-group list-group-flush">
             #{entries.map { |e| entry_html(e) }.join}
@@ -66,7 +67,11 @@ Jekyll::Hooks.register :pages, :post_render do |page|
   next if entries.nil? || entries.empty?
 
   marker = '<a class="anchor" id="skills"></a>'
-  card = XinxinCvService.card_html(entries, page.data["lang"] == "zh" ? "审稿服务" : "Service")
+  card = if page.data["lang"] == "zh"
+           XinxinCvService.card_html(entries, "审稿服务", "cv-service")
+         else
+           XinxinCvService.card_html(entries)
+         end
   page.output = if page.output.include?(marker)
                   page.output.sub(marker) { card + marker }
                 else
